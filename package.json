@@ -12,7 +12,7 @@
   "description": "",
   "devDependencies": {
     "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.25",
     "tailwindcss": "^4.1.7"
   }
 }
